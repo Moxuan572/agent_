@@ -1,0 +1,20 @@
+#  数据库相关
+collection_name: agent
+persist_directory: chroma_db
+data_path: data
+md5_hex_store: md5.text
+allow_knowledge_file_type: ["txt","pdf"]    # 只允许pdf txt加入数据库
+
+chunk_size: 200
+chunk_overlap: 20
+separators: ["\n\n","\n",".",",","!","?","！","？","。","，"," ",""]
+
+#  检索相关
+k: 3
+c: 60
+fetch_k: 10
+weight: [0.5,0.5]
+lambda_mult: 0.3
+
+
+
